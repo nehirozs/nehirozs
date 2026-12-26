@@ -4,10 +4,6 @@ Computer Science at McGill University.
 
 Founder of [Antonio](https://myantonio.app) — an AI voice assistant I built for my own Mini Cooper, now used by 1,200+ people.
 
-Previously at Turkish Aerospace, Sabancı University & BSH.
-
-Classically trained ballet dancer and musician.
-
 [Website](https://nehirozsunar.com) · [LinkedIn](https://www.linkedin.com/in/nehirozsunar)
 
 ## 🌐 Socials:
